@@ -2,12 +2,13 @@
 using design_patterns.Services;
 using design_patterns.Strategies;
 
+
 Order order = new Order
 {
     Id = 1001,
-    OrderAmount = 500m,
+    OrderAmount = 50,
     WeightKg = 10,
-    DestinationCountry = "Germany"
+    DestinationCountry = "Afghanistan"
 };
 
 Console.WriteLine("====================> Enter the type of Shipping Method <=============");
